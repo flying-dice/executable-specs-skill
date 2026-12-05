@@ -70,7 +70,7 @@ This skill is the shared memory of how specs are kept. When a piece of work chan
 gate, a convention) or turns up something the next agent should know (a pitfall, a step pattern that works, a fix that
 took a while to find), update the skill in the same piece of work:
 
-1. Edit it in [flying-dice/executable-specs](https://github.com/flying-dice/executable-specs), never inside a
+1. Edit it in [flying-dice/executable-specs-skill](https://github.com/flying-dice/executable-specs-skill), never inside a
    project's `.agents/skills/executable-specs` submodule.
 2. Keep it to what has been run: every command and rule must have been used on a real spec.
 3. Push to `main`, then bump the submodule in the project you are working in

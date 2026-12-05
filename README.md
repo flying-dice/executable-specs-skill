@@ -27,7 +27,7 @@ The repository is one skill. Add it as a submodule in the shared skills folder, 
 link it for Claude Code, which reads `.claude/skills`:
 
 ```sh
-git submodule add https://github.com/flying-dice/executable-specs.git .agents/skills/executable-specs
+git submodule add https://github.com/flying-dice/executable-specs-skill.git .agents/skills/executable-specs
 mkdir -p .claude/skills
 ln -s ../../.agents/skills/executable-specs .claude/skills/executable-specs
 git add .gitmodules .agents/skills/executable-specs .claude/skills/executable-specs
