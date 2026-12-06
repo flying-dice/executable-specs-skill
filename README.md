@@ -1,5 +1,11 @@
 # executable-specs
 
+> **Superseded by [fd-build](https://github.com/flying-dice/fd-build-skill).** This skill is no longer updated. Its
+> content now lives in fd-build as `references/specs.md` and `references/spec-frameworks.md`, where writing the
+> `.feature` files from the plan's user stories and acceptance criteria is the first step of building. Install
+> fd-build at `.agents/skills/fd-build` instead, and remove this submodule as described under
+> [Remove it](#remove-it).
+
 An agent skill for spec-driven development with an executable spec: Gherkin `.feature` files in `features/`, beside
 the `README.md` at the capability root, that run against the capability as a black box and pass at all times, so
 every change is checked against exactly what the capability promised. It tells an agent how to
